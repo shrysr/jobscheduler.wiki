@@ -7,7 +7,7 @@ This program was originally created to :
 1. Seamlessly run/launch different ANSYS CFX simulations one after the other (FIFO, based on Windows dates), continuously and automatically  
 2. To allow different priority levels for simulations, based on need  
 
-This program has been successfully run for a year as of today (13/04/2015), and allowed the team I work in to thoroughly rely on a mini cluster of 32 cores (4 computers). 6 months ago, another cluster of 4 computers (32 cores) was added. As of now, the 2 clusters run separately, using the above python script, with some modifications.
+This program has been successfully run for a year as of today (13/04/2015), and allowed the team I work in to thoroughly rely on a mini cluster of 32 cores (4 computers). 6 months ago, another cluster of 4 computers (32 cores) was added. As of now, the 2 clusters run separately, using individual instances of the above python script, with some modifications.
 
 Currently- there are 4 levels of priority. From highest to lowest priority - they are listed below:  
 X. Small Runs  
