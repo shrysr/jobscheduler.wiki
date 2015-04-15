@@ -25,4 +25,5 @@ Python 2.7 was used, due to the extensive libraries available and the ease of le
 4. The earliest input file in a folder is selected, moved to a working location and the file/run is then launched.  
 5. When the run/simulation is finished, the script checks for the existence of a result and out file and moves the input and output files to a 'completed' location.  
 
+![Flowchart](https://drive.google.com/open?id=0B3sjdlj9IJ6aQjZBTUxGa3RuYUE&authuser=0)
 
