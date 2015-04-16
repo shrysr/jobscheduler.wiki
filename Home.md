@@ -5,7 +5,7 @@ To be able to have a portable multi-platform ANSYS CFX job scheduler that is abs
 
 ***
 ###  ***History***  
-This program was originally created to :  
+This program was originally created in May 2014 to :  
 1. Seamlessly run/launch different ANSYS CFX simulations one after the other (FIFO, based on Windows dates), continuously and automatically  
 2. To allow different priority levels for simulations, based on need  
 
