@@ -4,6 +4,10 @@
 To be able to have a portable multi-platform ANSYS CFX job scheduler that is absolutely simple to deploy.
 
 ***
+###In a Line:  
+The program scans a set of folders, one after the other and automatically launches CFX def Files on a first-in-first-out (windows dates) basis.
+
+***
 ###  ***History***  
 This program was originally created in May 2014 to :  
 1. Seamlessly run/launch different ANSYS CFX simulations one after the other (FIFO, based on Windows dates), continuously and automatically  
