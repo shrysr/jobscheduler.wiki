@@ -1,8 +1,8 @@
 **References and notes:**  
 
-The existence of a system that is structured atleast to a certain extent and also offering several options to the user can significantly improve productivity.
+The existence of a system that is structured atleast to a certain extent and also offering several options to the user can significantly improve productivity. This is especially in small teams and relatively smaller cluster setups.
 
-However, there are several factors to consider when distributing a CFD simulation. The bandwidth is very important, and several conclusive factors can be discerned from the following discussions:
+However, there are several factors to consider when distributing a CFD simulation. The bandwidth is very important, and several conclusive factors can be discerned from studying the following discussions:
 
 1. [CFD Online Disussion on Hardware](http://www.cfd-online.com/Forums/hardware/139045-why-not-install-cluster-connecting-workstations-together-cfd-application.html)
 2. [CFD Online Discussion on Hyperthreading](http://www.cfd-online.com/Forums/hardware/140940-processor-i5-vs-i7-hyperthreading.html)
